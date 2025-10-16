@@ -2,6 +2,10 @@
   font-family: "WisdomScript";
   src: url(../fonts/WisdomScript-Regular.ttf) format("truetype");
 }
+@font-face {
+  font-family: "DroidSerif";
+  src: url(../fonts/DroidSerif.ttf) format("truetype");
+}
 /* Variables */
 
-/*# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbIi4uL3Nhc3Mvc3R5bGUuc2NzcyIsInN0eWxlLmNzcyJdLCJuYW1lcyI6W10sIm1hcHBpbmdzIjoiQUFBQTtFQUNJLDJCQUFBO0VBQ0EsOERBQUE7QUNDSjtBREVBLGNBQUEiLCJmaWxlIjoic3R5bGUuY3NzIn0= */
+/*# sourceMappingURL=style.css.map */

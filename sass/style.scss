@@ -3,6 +3,11 @@
     src: url(../fonts/WisdomScript-Regular.ttf) format('truetype');
 }
 
+@font-face {
+    font-family: 'DroidSerif';
+    src: url(../fonts/DroidSerif.ttf) format('truetype');
+}
+
 /* Variables */
 
 $main: #fff;
@@ -12,3 +17,4 @@ $icons: #000;
 
 $font-brand: 'WisdomScript';
 $font-main: 'Montserrat';
+$font-secondary: 'DroidSerif';
