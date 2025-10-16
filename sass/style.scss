@@ -18,3 +18,121 @@ $icons: #000;
 $font-brand: 'WisdomScript';
 $font-main: 'Montserrat';
 $font-secondary: 'DroidSerif';
+
+/* Global */
+
+*,*::before,*::after{
+    box-sizing: border-box;
+    margin: 0;
+}
+
+html, body{
+    background-color: $main;
+    font-family: $font-main;
+}
+
+.btn{
+    background: $accent;
+    text-decoration: none;
+    color: $main;
+    border-radius: 4px;
+
+    font-size: 25px;
+    font-family: $font-main;
+    font-weight: 700;
+    padding: 20px 64px;
+}
+
+/* Splash */
+
+.splash{
+
+    background-image: url(/images/splash\ img.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow: hidden;
+    position: relative;
+
+    width: 100%;
+
+    &::after{
+        position: absolute;
+        content: "";
+        height: 100%;
+        width: 100%;
+        top: 0;
+        left: 0;
+
+        background: #000;
+        opacity: 50%;
+
+        z-index: 1;
+    }
+
+    nav{
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        margin: 60px 321px;
+
+        z-index: 2;
+
+        .brand a{
+            color: $accent;
+            font-family: $font-brand;
+            text-decoration: none;
+            font-size: 36px;
+            letter-spacing: 2px;
+            line-height: 56px;
+            
+        }
+
+        ul{
+            list-style: none;
+            display: flex;
+            align-items: center;
+            gap: 54px;
+
+            li a{
+                font-size: 19px;
+                line-height: 56px;
+                font-weight: 400;
+                text-align: center;
+                text-decoration: none;
+                color: $main;
+            }
+        }
+    }
+
+    .page-title{
+        position: relative;
+        color: $main;
+        text-align: center;
+        margin: 250px auto;
+
+        z-index: 2;
+        
+
+        h2{
+            font-family: $font-secondary;
+            font-size: 55px;
+            line-height: 55px;
+            letter-spacing: -1px;
+            font-weight: 400;
+            font-style: italic;
+            margin: 0;
+        }
+
+        h1{
+            font-size: 103px;
+            line-height: 103px;
+            letter-spacing: -3px;
+            font-weight: 700;
+            margin-top: 50px;
+            margin-bottom: 75px;
+        }
+    }
+
+}
