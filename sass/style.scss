@@ -280,3 +280,60 @@ html, body{
 
     }
 }
+
+/* Footer */
+
+footer{
+
+    display: flex;
+    align-items: center;
+
+    padding-bottom: 60px;
+    padding-top: 60px;
+
+    .footer-left, .footer-right,{
+        flex: 33.3%
+    }
+
+    .footer-left{
+        p{
+
+            font-size: 19px;
+            letter-spacing: 0px;
+            line-height: 30px;
+            font-weight: 400;
+            color: #555555;
+            padding-left: 300px;
+        }
+    }
+
+    .footer-center{
+        ul{
+            list-style: none;
+
+            display: flex;
+            gap: 15px;
+
+            font-size: 0;
+
+            li{
+                a{
+                    text-decoration: none;
+                    i{
+                        font-size: 25px;
+                        color: $main;
+                        background-color: $icons;
+                        border-radius: 50%;
+                        height: 55px;
+                        width: 55px;
+                        
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                    }
+                }
+            }
+        }
+    }
+
+}
