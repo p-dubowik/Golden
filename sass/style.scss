@@ -340,6 +340,131 @@ footer{
 
 /* Media Queries*/
 
+@media (max-width: 1200px){
+
+    .section-title{
+
+        padding-top: 30px;
+        padding-bottom: 35px;
+        h2{
+            font-size: 40px;
+            margin-bottom: 3px;
+        }
+
+        p{
+            font-size: 20px;
+        }
+    }
+
+    .btn{
+        font-size: 25px;
+        padding: 15px 20px;
+    }
+
+        .splash{
+        background-position: center;
+        height: 70vh;
+
+        nav{
+            margin: 20px 0;
+            flex-direction: column-reverse;
+            justify-content: space-around;
+            align-items: center;
+
+            width: 100%;
+            ul{
+                margin: 0 50px 10px 0;
+                gap: 20px;
+                
+                li a{
+                    font-size: 15px;
+                    padding: 0;
+                }
+            }
+        }
+
+        .page-title{
+            margin: auto;
+            margin-top: 80px;
+
+            h2{
+                font-size: 35px;
+                line-height: 35px;
+            }
+
+            h1{
+                font-size: 55px;
+                line-height: 55px;
+                margin-top: 20px;
+                margin-bottom: 60px;
+            }
+        }
+    }
+
+    .services{
+        .services-content{
+            margin: 0;
+            width: 80%;
+            gap: 50px;
+            padding-bottom: 30px;
+
+            .services-icon{
+
+                margin-bottom: 10px;
+
+            }
+
+            h3{
+                font-size: 20px;
+                margin-bottom: 10px;
+            }
+
+            p{
+                font-size: 18px;
+            }
+        }
+    }
+
+    .portfolio{
+        margin-top: 30px;
+        padding-bottom: 30px;
+        .portfolio-cards{
+            flex-direction: row;
+            margin: 0;
+            .portfolio-card{
+                width: 40%;
+
+            }
+        }
+    }
+
+    footer{
+        flex-direction: column-reverse;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+
+        padding-top: 20px;
+        .footer-left{
+            flex: 1;
+            
+            p{
+                padding-left: 0;
+                width: 100%;
+                padding-bottom: 30px;
+
+            }
+        }
+
+        .footer-center{
+            flex: 1;
+        }
+    }
+
+    
+}
+
+
 @media (max-width: 430px){
 
     .section-title{
@@ -446,27 +571,5 @@ footer{
         }
     }
 
-    footer{
-        flex-direction: column-reverse;
-        justify-content: center;
-        align-items: center;
-        gap: 15px;
-
-        padding-top: 20px;
-        .footer-left{
-            flex: 1;
-            
-            p{
-                padding-left: 0;
-                width: 100%;
-                padding-bottom: 30px;
-
-            }
-        }
-
-        .footer-center{
-            flex: 1;
-        }
-    }
 
 }
