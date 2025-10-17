@@ -43,6 +43,30 @@ html, body{
     padding: 20px 64px;
 }
 
+.section-title{
+        
+    text-align: center;
+    margin-top: 160px;
+    margin-bottom: 105px;
+
+    h2{
+        font-size: 55px;
+        letter-spacing: -1px;
+        line-height: 55px;
+        font-weight: 700;
+        margin-bottom: 25px;
+    }
+
+    p{
+        margin: 0;
+        font-size: 22px;
+        color: #777777;
+        font-weight: 400;
+        font-family: $font-secondary;
+    }
+
+    }
+
 /* Splash */
 
 .splash{
@@ -146,31 +170,6 @@ html, body{
     align-items: center;
     justify-content: center;
 
-    
-    .services-title{
-        
-        text-align: center;
-        margin-top: 160px;
-        margin-bottom: 105px;
-
-        h2{
-            font-size: 55px;
-            letter-spacing: -1px;
-            line-height: 55px;
-            font-weight: 700;
-            margin-bottom: 25px;
-        }
-
-        p{
-            margin: 0;
-            font-size: 22px;
-            color: #777777;
-            font-weight: 400;
-            font-family: $font-secondary;
-
-        }
-
-    }
 
     .services-content{
         display: flex;
